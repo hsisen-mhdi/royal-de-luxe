@@ -14,7 +14,7 @@ const ContactSection = () => {
           {[
             { icon: Phone, title: "الهاتف", info: "0670185238", sub: "اتصلي بنا في أي وقت",link: "tel:0670185238" },
             { icon: MapPin, title: "الموقع", info: "Alger / essayage par rendez-vous à domicile", sub: "زوري صالة العرض" },
-            { icon: Clock, title: "ساعات العمل", info: "السبت - الخميس: 09:00 - 17:00", sub: "الجمعة: مغلق" },
+            { icon: Clock, title: "ساعات العمل", info: "كـل يـوم", sub: "نحن هنا لخدمتك" },
             { icon: Instagram, title: "انستغرام", info: "@Royal_de_luxe_", sub: "تابعينا", link: "https://www.instagram.com/royal_de_luxe_?igsh=MWh0bzIxb3lteGhkdg==" },
             { icon: Facebook, title: "فيسبوك", info: "Royal de Luxe bba", sub: "أعجبي بصفحتنا", link: "https://www.facebook.com/share/1Cf28247ch/?mibextid=wwXIfr" },
           ].map((item) => {
