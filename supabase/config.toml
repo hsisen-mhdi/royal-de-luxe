@@ -1,0 +1,4 @@
+project_id = "oessgfyypkixxcnxwcxx"
+
+[functions.send-telegram-order]
+verify_jwt = false
